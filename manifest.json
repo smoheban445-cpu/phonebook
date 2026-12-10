@@ -1,7 +1,7 @@
 {
   "name": "مدیریت هوشمند مخاطبین",
   "short_name": "مخاطبین",
-  "start_url": "./phonebook.html",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f6f4fc",
   "theme_color": "#6d28d9",
@@ -10,15 +10,13 @@
   "icons": [
     {
       "src": "icon.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "sizes": "192x192",
+      "type": "image/png"
     },
     {
       "src": "icon.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "sizes": "512x512",
+      "type": "image/png"
     }
   ]
 }
